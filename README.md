@@ -40,7 +40,7 @@ Eventora is a full-stack MERN event booking platform that allows users to explor
 Create a `server/.env` file:
 
 ```env
-MONGO_URI=mongodb://127.0.0.1:27017/eventora
+MONGO_URI=your_mongodb_connection_string
 JWT_SECRET=your_jwt_secret
 EMAIL_USER=your_gmail_address
 EMAIL_PASS=your_gmail_app_password
