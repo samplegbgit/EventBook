@@ -47,6 +47,8 @@ EMAIL_PASS=your_gmail_app_password
 PORT=5000
 ```
 
+Replace the placeholder values with your own configuration. You can change `PORT` if port 5000 is already in use on your machine.
+
 ### 2. Install Dependencies
 
 From the project root:
