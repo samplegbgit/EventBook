@@ -1,4 +1,4 @@
-# 🎟️ Eventora – Full-Stack Event Booking Platform
+# 🎟️ EventBook – Full-Stack Event Booking Platform
 
 Eventora is a full-stack MERN event booking platform that allows users to explore events, book tickets, and track booking statuses. It provides an admin dashboard for managing events, verifying bookings, and handling payments.
 
